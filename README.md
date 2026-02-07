@@ -1,9 +1,10 @@
 # Pace-
 For education purpose- code copied from Leetcode
 
-class Solution {
-public:
-    bool isValidSudoku(vector<vector<char>>& board) {
+
+       class Solution {
+      public:
+                bool isValidSudoku(vector<vector<char>>& board) {
         bool row[9][9] = {false};
         bool col[9][9] = {false};
         bool box[9][9] = {false};
@@ -23,4 +24,4 @@ public:
         }
         return true;
     }
-};a
+    };
